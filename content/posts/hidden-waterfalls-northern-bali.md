@@ -1,6 +1,8 @@
 ---
 title: "The Hidden Waterfalls of Northern Bali"
 slug: "hidden-waterfalls-northern-bali"
+metaTitle: "Hidden Waterfalls Guide - Northern Bali"
+metaDescription: "Explore the secret waterfalls of Northern Bali. A complete guide to Sekumpul, Aling-Aling and more."
 excerpt: "Discover the pristine cascades hidden deep in Bali's northern jungles, where few tourists venture and nature remains untouched."
 image: "https://images.unsplash.com/photo-1519904981063-b0cf448d479e?q=80&w=2670&auto=format&fit=crop"
 categories: ["Nature", "Adventure"]
@@ -17,6 +19,8 @@ The trek is punishing for the unprepared. You'll descend nearly 300 steps carved
 ## The Descent into the Green
 
 The path down was less a trail and more a negotiation with gravity. Moss-covered steps, some barely wider than my foot, wound through a tunnel of green so dense it felt like walking through a living cathedral. The air was thick with humidity and the sound of rushing water grew louder with each step.
+
+![Walking down the path](https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=2621&auto=format&fit=crop)
 
 Local guides will offer their services at the entrance, and I'd recommend taking one. Not just for the path-finding, but for the stories. Mine was a man named Wayan who'd been guiding here for twenty years. He pointed out medicinal plants, warned me about the slippery sections, and told me about the ceremonies held at the waterfall's base.
 

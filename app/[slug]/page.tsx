@@ -27,8 +27,8 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
         }
     }
     return {
-        title: `${post.title} | BaliCurated`,
-        description: post.excerpt || 'A visual journey into the heart of Bali luxury.',
+        title: post.metaTitle ? `${post.metaTitle} | BaliCurated` : `${post.title} | BaliCurated`,
+        description: post.metaDescription || post.excerpt || 'A visual journey into the heart of Bali luxury.',
         openGraph: {
             images: post.mainImage?.asset?.url ? [post.mainImage.asset.url] : [],
         }

@@ -23,6 +23,8 @@ export interface Post {
         bio?: string;
     };
     body: string;
+    metaTitle?: string;
+    metaDescription?: string;
 }
 
 export function getAllPosts(): Post[] {
@@ -57,7 +59,9 @@ export function getAllPosts(): Post[] {
                 categories: data.categories || [],
                 publishedAt: data.publishedAt,
                 author: data.author,
-                body
+                body,
+                metaTitle: data.metaTitle,
+                metaDescription: data.metaDescription
             } as Post;
         })
         .sort((a, b) => {
@@ -92,7 +96,9 @@ export function getPostBySlug(slug: string): Post | null {
             categories: data.categories || [],
             publishedAt: data.publishedAt,
             author: data.author,
-            body
+            body,
+            metaTitle: data.metaTitle,
+            metaDescription: data.metaDescription
         } as Post;
     } catch (error) {
         return null;
